@@ -1,41 +1,83 @@
-Introduction
-Our privacy policy will help you understand what information we collect at Level-Up Developer, how Level-Up Developer uses it, and what choices you have. Level-Up Developer built the ["Color Sort"] app as a free app. This SERVICE is provided by Level-Up Developer at no cost and is intended for use as is. If you choose to use our Service, then you agree to the collection and use of information in relation with this policy. The Personal Information that we collect are used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible in our website, unless otherwise defined in this Privacy Policy.
+# Privacy Policy
 
-Information Collection and Use
-For a better experience while using our Service, we may require you to provide us with certain personally identifiable information, including but not limited to users name, email address, gender, location, pictures. The information that we request will be retained by us and used as described in this privacy policy.
-The app does use third party services that may collect information used to identify you.
+**Color Sort** · Effective date: December 20, 2026
 
-Cookies
-Cookies are files with small amount of data that is commonly used an anonymous unique identifier. These are sent to your browser from the website that you visit and are stored on your devices’s internal memory.
+This Privacy Policy describes how **Abd Al Salam** (“we”, “us”, or “our”) handles information when you use the mobile game **Color Sort** (the “App”), available on Google Play.
 
-This Services does not uses these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collection information and to improve their services. You have the option to either accept or refuse these cookies, and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+## 1. Summary
 
-Location Information
-Some of the services may use location information transmitted from users' mobile phones. We only use this information within the scope necessary for the designated service.
+- We do **not** operate user accounts or collect names, emails, or passwords in the App.
+- Game progress and settings are stored **locally on your device**.
+- The App shows ads through **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff**, which may collect data for advertising purposes.
 
-Device Information
-We collect information from your device in some cases. The information will be utilized for the provision of better service and to prevent fraudulent acts. Additionally, such information will not include that which will identify the individual user.
+## 2. Information stored on your device
 
-Service Providers
-We may employ third-party companies and individuals due to the following reasons:
+The App saves the following data locally using your device’s storage (SharedPreferences). This data stays on your device and is not sent to our servers:
 
-To facilitate our Service;
-To provide the Service on our behalf;
-To perform Service-related services; or
-To assist us in analyzing how our Service is used.
-We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+- Level progress, stars earned, and highest completed level
+- Endless mode best run
+- Timer mode and sound/mute preferences
+- Daily undo and hint credit counts
 
-Security
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
+You can delete this data by clearing the App’s storage in your device settings or uninstalling the App.
 
-Children’s Privacy
-This Services do not address anyone under the age of 13. We do not knowingly collect personal identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.
+## 3. Information collected by third parties (advertising)
 
-Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page.
+We use **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff** to display banner ads and optional rewarded ads. These partners may collect and use information such as:
 
-Contact Us
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.
-Contact Information:
-Email: abodmohsen0@gmail.com
+- The Android Advertising ID and device identifiers, also used to prevent fraud
+- Device type, operating system version, and language
+- IP address (approximate location)
+- Ad interactions (views, clicks)
+- App activity related to ad delivery and measurement
+
+This data is used to show ads, measure ad performance and prevent fraud. Ads are personalized **only if you agree** in the App. You can change your choice any time. For more details, see our partners’ policies:
+
+- [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
+- [Unity Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+- [Meta Privacy Policy](https://www.facebook.com/privacy/policy/)
+- [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
+
+**Fonts:** the App downloads its text fonts from **Google Fonts** (fonts.gstatic.com). Google receives your IP address to deliver them; no other data is sent. See the [Google Fonts privacy FAQ](https://developers.google.com/fonts/faq/privacy).
+
+## 4. How we use information
+
+- **Local game data:** to save your progress and preferences.
+- **Ad data (via our ad partners):** to fund the free App through advertising. We do not receive personally identifiable information about individual users from them.
+
+## 5. Legal bases (EEA/UK users)
+
+Where applicable, we rely on **legitimate interests** to provide the App and display ads, and on **consent** where required. The App asks for your ad choice on first launch, and you can change it with “Privacy options” on the home screen.
+
+## 6. Your choices
+
+- **Privacy options:** tap “Privacy options” on the App’s home screen to change your ad choice.
+- **Limit ad tracking:** follow your device manufacturer’s instructions for privacy and advertising settings.
+- **Rewarded ads:** watching ads is optional and only used when you choose to earn undo or hint credits.
+- **Delete local data:** clear app storage or uninstall the App.
+
+## 7. Children’s privacy
+
+Color Sort is intended for adults aged 18 and over. It is not directed to children, and we do not knowingly collect personal information from children. If you believe a child has used the App, contact us and we will help you address it.
+
+## 8. Data retention
+
+Local game data remains on your device until you clear it or uninstall the App. Our ad partners retain ad-related data according to their own retention policies.
+
+## 9. Security
+
+We do not operate backend servers for gameplay data. Information processed by our ad partners and Google Fonts is subject to their own security practices.
+
+## 10. International transfers
+
+Our ad partners and Google Fonts may process data in countries other than your own. See their privacy policies for transfer safeguards.
+
+## 11. Changes to this policy
+
+We may update this Privacy Policy from time to time. The “Effective date” at the top will change when we do. Continued use of the App after changes means you accept the updated policy.
+
+## 12. Contact us
+
+Questions about this Privacy Policy? Contact:  
+**Abd Al Salam**  
+Email: [abodmohsen0@gmail.com](mailto:abodmohsen0@gmail.com)
