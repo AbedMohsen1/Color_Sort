@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Color Sort** · Effective date: December 20, 2026
+**Color Sort** · Effective date: December 21, 2026
 
-This Privacy Policy describes how **Abd Al Salam** (“we”, “us”, or “our”) handles information when you use the mobile game **Color Sort** (the “App”), available on Google Play.
+This Privacy Policy describes how **AlSalam Company** (“we”, “us”, or “our”) handles information when you use the mobile game **Color Sort** (the “App”), available on Google Play.
 
 ## 1. Summary
 
@@ -79,5 +79,6 @@ We may update this Privacy Policy from time to time. The “Effective date” at
 ## 12. Contact us
 
 Questions about this Privacy Policy? Contact:  
-**Abd Al Salam**  
-Email: [abodmohsen0@gmail.com](mailto:abodmohsen0@gmail.com)
+**AlSalam Company**  
+Website: [alsalam.company](https://alsalam.company)  
+Email: [info@alsalam.company](mailto:info@alsalam.company)
