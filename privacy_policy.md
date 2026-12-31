@@ -1,14 +1,14 @@
 # Privacy Policy
 
-**Color Sort** · Effective date: December 21, 2026
+**Color Sort** · Effective date: December 31, 2026
 
-This Privacy Policy describes how **AlSalam Company** (“we”, “us”, or “our”) handles information when you use the mobile game **Color Sort** (the “App”), available on Google Play.
+This Privacy Policy describes how **AlSalam Company** (“we”, “us”, or “our”) handles information when you use the mobile game **Color Sort**, listed on Google Play as **Water Sort: Color Pour Puzzle** (the “App”), available on Google Play.
 
 ## 1. Summary
 
 - We do **not** operate user accounts or collect names, emails, or passwords in the App.
 - Game progress and settings are stored **locally on your device**.
-- The App shows ads through **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff**, which may collect data for advertising purposes.
+- Ads are shown **only to players aged 18 and over**. They come through **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff**, which may collect data for advertising purposes.
 
 ## 2. Information stored on your device
 
@@ -18,12 +18,13 @@ The App saves the following data locally using your device’s storage (SharedPr
 - Endless mode best run
 - Timer mode and sound/mute preferences
 - Daily undo and hint credit counts
+- Year of birth entered on the age screen, and your ad choice
 
 You can delete this data by clearing the App’s storage in your device settings or uninstalling the App.
 
 ## 3. Information collected by third parties (advertising)
 
-We use **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff** to display banner ads and optional rewarded ads. These partners may collect and use information such as:
+This section applies **only to players aged 18 and over**. We use **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff** to display banner ads and optional rewarded ads. These partners may collect and use information such as:
 
 - The Android Advertising ID and device identifiers, also used to prevent fraud
 - Device type, operating system version, and language
@@ -58,7 +59,7 @@ Where applicable, we rely on **legitimate interests** to provide the App and dis
 
 ## 7. Children’s privacy
 
-Color Sort is intended for adults aged 18 and over. It is not directed to children, and we do not knowingly collect personal information from children. If you believe a child has used the App, contact us and we will help you address it.
+Color Sort can be played by all ages, including children. On first launch the App asks for the year of birth. The answer is stored only on the device and is never sent to us or anyone else. For players under 18, and until the question is answered, the App starts no advertising SDK: it shows no ads, does not send the Advertising ID or other device identifiers to ad networks, and hides links to chat and social media. We do not knowingly collect personal information from children. If you have a question or concern about a child’s privacy, contact us and we will help.
 
 ## 8. Data retention
 
@@ -81,4 +82,5 @@ We may update this Privacy Policy from time to time. The “Effective date” at
 Questions about this Privacy Policy? Contact:  
 **AlSalam Company**  
 Website: [alsalam.company](https://alsalam.company)  
-Email: [info@alsalam.company](mailto:info@alsalam.company)
+Email: [info@alsalam.company](mailto:info@alsalam.company)  
+Phone: +970 599 226 778
