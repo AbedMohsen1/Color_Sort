@@ -8,7 +8,7 @@ This Privacy Policy describes how **AlSalam Company** (“we”, “us”, or �
 
 - We do **not** operate user accounts or collect names, emails, or passwords in the App.
 - Game progress and settings are stored **locally on your device**.
-- Ads are shown **only to players aged 18 and over**. They come through **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff**, which may collect data for advertising purposes.
+- Ads are shown **only to players aged 18 and over**. They come through **Unity LevelPlay, Unity Ads and Liftoff**, which may collect data for advertising purposes.
 
 ## 2. Information stored on your device
 
@@ -24,7 +24,7 @@ You can delete this data by clearing the App’s storage in your device settings
 
 ## 3. Information collected by third parties (advertising)
 
-This section applies **only to players aged 18 and over**. We use **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff** to display banner ads and optional rewarded ads. These partners may collect and use information such as:
+This section applies **only to players aged 18 and over**. We use **Unity LevelPlay, Unity Ads and Liftoff** to display banner ads and optional rewarded ads. These partners may collect and use information such as:
 
 - The Android Advertising ID and device identifiers, also used to prevent fraud
 - Device type, operating system version, and language
@@ -36,7 +36,6 @@ This data is used to show ads, measure ad performance and prevent fraud. Ads are
 
 - [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 - [Unity Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
-- [Meta Privacy Policy](https://www.facebook.com/privacy/policy/)
 - [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
 
 **Fonts:** the App downloads its text fonts from **Google Fonts** (fonts.gstatic.com). Google receives your IP address to deliver them; no other data is sent. See the [Google Fonts privacy FAQ](https://developers.google.com/fonts/faq/privacy).
